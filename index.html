@@ -6,31 +6,19 @@
   <meta name="description" content="Paintings by Nancy Nguyen.">
   <meta name="theme-color" content="#ffffff">
   <title>Nancy Nguyen</title>
-  <link rel="stylesheet" href="https://unpkg.com/pageable@0.6.6/dist/pageable.min.css">
-  <link rel="stylesheet" href="assets/css/style.css?v=slide-gap-1">
-  <script src="https://unpkg.com/pageable@0.6.6/dist/pageable.min.js" defer></script>
-  <script src="assets/js/site.js?v=slide-gap-1" defer></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=scroll-feed-1">
+  <script src="assets/js/site.js?v=scroll-feed-1" defer></script>
 </head>
-<body class="prayer-wheel">
+<body class="scroll-feed">
   <header class="site-header">
-    <a class="site-name" href="#artwork-1" aria-label="Nancy Nguyen, return to first painting">Nancy Nguyen</a>
-    <div class="mantra-transition" aria-hidden="true"><span>oṃ tāre tuttāre ture svāhā</span></div>
+    <a class="site-name" href="#top" aria-label="Nancy Nguyen, return to top">Nancy Nguyen</a>
     <a class="instagram-header-link" data-instagram-link href="https://www.instagram.com/oaht.n/" target="_blank" rel="noreferrer" aria-label="Nancy Nguyen on Instagram">
       <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.7" cy="6.5" r="1.1" fill="currentColor"/></svg>
     </a>
   </header>
-
-  <main>
-
-    <div class="scroll-cue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" /><path d="M6 4l6 6 6-6" /></svg></div>
-
-    <div id="wheel-track" class="wheel-track" aria-label="Paintings">
-      <section id="wheel-start" class="wheel-card wheel-loading" data-anchor="artwork-1" aria-label="Paintings">
-        <p class="empty-state">Paintings will appear here when added to <code>data/artworks.json</code>.</p>
-      </section>
-    </div>
-  </main>
-
+  <main id="top"><div id="artwork-feed" class="artwork-feed" aria-label="Paintings">
+    <p class="empty-state">Paintings will appear here when added to <code>data/artworks.json</code>.</p>
+  </div></main>
   <dialog id="artwork-dialog" class="artwork-dialog" aria-label="Artwork details">
     <button class="dialog-close" type="button" aria-label="Close artwork details">Close <span aria-hidden="true">×</span></button>
     <div id="dialog-content"></div>
