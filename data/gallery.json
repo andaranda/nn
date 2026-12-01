@@ -1,8 +1,14 @@
 [
-  {"id":"NN001","name":"Untitled","position":1,"include":true},
-  {"id":"NN006","name":"Tuttare","position":2,"include":true},
-  {"id":"NN002","name":"Kleshas","position":3,"include":true},
-  {"id":"NN004","name":"Namo Kṣitigarbha, Namo Śyāmatārā","position":4,"include":true},
-  {"id":"NN005","name":"Mt Meru!","position":5,"include":true},
-  {"id":"NN007","name":"Visitor","position":6,"include":true}
+  {"id":"NN001","position":1,"include":true,"name":"Untitled"},
+  {"id":"NN002","position":3,"include":true,"name":"Kleshas"},
+  {"id":"NN003","position":4,"include":false,"name":"Your Gods are in Rebirth",},
+  {"id":"NN004","position":4,"include":true,"name":"Namo Kṣitigarbha, Namo Śyāmatārā"},
+  {"id":"NN005","position":5,"include":true,"name":"Mt Meru!"},
+  {"id":"NN006","position":2,"include":true,"name":"Tuttare"},
+  {"id":"NN007","position":6,"include":true,"name":"Visitor"},
+  {"id":"NN008","position":3,"include":false,"name":"Adornments of the Birds"},
+  {"id":"NN009","position":4,"include":true,"name":"A Duck, Again"},
+  {"id":"NN010","position":5,"include":false,"name":"Into the bardo we go"},
+  {"id":"NN011","position":6,"include":false,"name":"Entering the Belly of a Horse and Coming Out the Womb of a Mule"},
+  {"id":"NN012","position":2,"include":false,"name":"Naga Comes to Say Hello"}
 ]
