@@ -7,7 +7,7 @@
   {"id":"NN006","position":2,"include":true,"name":"Tuttare"},
   {"id":"NN007","position":6,"include":true,"name":"Visitor"},
   {"id":"NN008","position":3,"include":false,"name":"Adornments of the Birds"},
-  {"id":"NN009","position":4,"include":true,"name":"A Duck, Again"},
+  {"id":"NN009","position":4,"include":false,"name":"A Duck, Again"},
   {"id":"NN010","position":5,"include":false,"name":"Into the bardo we go"},
   {"id":"NN011","position":6,"include":false,"name":"Entering the Belly of a Horse and Coming Out the Womb of a Mule"},
   {"id":"NN012","position":2,"include":false,"name":"Naga Comes to Say Hello"}
