@@ -30,16 +30,8 @@
    "alt": "",
    "description": ""
  },
- {
-   "id": "NN003",
-  "title": "Your Gods are in Rebirth",
-   "year": "2025",
-   "medium": "Oil on silk",
-   "dimensions": "25 x 26 in",
-   "image": "YourGodsareinRebirth.jpg",
-   "alt": "",
-   "description": ""
- },
+
+
  {
    "id": "NN004",
    "title": "Namo Kṣitigarbha, Namo Śyāmatārā",
@@ -67,26 +59,6 @@
    "medium": "Oil on canvas",
    "dimensions": "16 x 20 in",
    "image": "7_Visitor.jpeg",
-   "alt": "",
-   "description": ""
- },
- {
-   "id": "NN009",
-   "title": "A Duck, Again",
-   "year": "2025",
-   "medium": "Oil on silk",
-   "dimensions": "17 x 16 inches",
-   "image": "ADuckAgain.jpg",
-   "alt": "",
-   "description": ""
- },
- {
-   "id": "NN010",
-   "title": "Into the bardo we go",
-   "year": "2025",
-   "medium": "Oil on canvas",
-   "dimensions": "40 x 40 in",
-   "image": "IntoTheBardoWeGo.jpg",
    "alt": "",
    "description": ""
  }
