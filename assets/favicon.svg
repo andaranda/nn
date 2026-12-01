@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="sphere" cx="30%" cy="24%" r="78%">
+      <stop offset="0" stop-color="#b9e5a1"/>
+      <stop offset=".38" stop-color="#65b85a"/>
+      <stop offset=".76" stop-color="#328a42"/>
+      <stop offset="1" stop-color="#176334"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="25%" cy="18%" r="60%">
+      <stop offset="0" stop-color="#fff" stop-opacity=".42"/>
+      <stop offset=".45" stop-color="#fff" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="32" cy="32" r="29" fill="url(#sphere)"/>
+  <circle cx="32" cy="32" r="29" fill="url(#glow)"/>
+</svg>
