@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <defs>
-    <radialGradient id="sphere" cx="30%" cy="24%" r="78%">
-      <stop offset="0" stop-color="#b9e5a1"/>
-      <stop offset=".38" stop-color="#65b85a"/>
-      <stop offset=".76" stop-color="#328a42"/>
-      <stop offset="1" stop-color="#176334"/>
+    <radialGradient id="jade" cx="34%" cy="28%" r="76%">
+      <stop offset="0" stop-color="#8dbb87"/>
+      <stop offset=".48" stop-color="#548c59"/>
+      <stop offset=".82" stop-color="#357348"/>
+      <stop offset="1" stop-color="#285b3b"/>
     </radialGradient>
-    <radialGradient id="glow" cx="25%" cy="18%" r="60%">
-      <stop offset="0" stop-color="#fff" stop-opacity=".42"/>
-      <stop offset=".45" stop-color="#fff" stop-opacity=".08"/>
+    <radialGradient id="soft" cx="27%" cy="24%" r="65%">
+      <stop offset="0" stop-color="#fff" stop-opacity=".16"/>
+      <stop offset=".55" stop-color="#fff" stop-opacity=".025"/>
       <stop offset="1" stop-color="#fff" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <circle cx="32" cy="32" r="29" fill="url(#sphere)"/>
-  <circle cx="32" cy="32" r="29" fill="url(#glow)"/>
+  <circle cx="32" cy="32" r="29" fill="url(#jade)"/>
+  <circle cx="32" cy="32" r="29" fill="url(#soft)"/>
 </svg>
