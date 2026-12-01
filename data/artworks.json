@@ -1,122 +1,92 @@
 [
-  {
-    "id": "NN001",
-    "title": "Untitled",
-    "year": "2026",
-    "medium": "Oil on canvas",
-    "dimensions": "55 x 55 in",
-    "image": "1_Untitled.jpeg",
-    "alt": "",
-    "description": ""
-  },
-  {
-    "id": "NN002",
-    "title": "Kleshas",
-    "year": "2026",
-    "medium": "Oil on canvas",
-    "dimensions": "24 x 48 in",
-    "image": "2_Kleshas.jpeg",
-    "alt": "",
-    "description": ""
-  },
-  {
-    "id": "NN003",
-   "title": "Your Gods are in Rebirth",
-    "year": "2025",
-    "medium": "Oil on silk",
-    "dimensions": "25 x 26 in",
-    "image": "YourGodsareinRebirth.jpg",
-    "alt": "",
-    "description": ""
-  },
-  {
-    "id": "NN004",
-    "title": "Namo Kṣitigarbha, Namo Śyāmatārā",
-    "year": "2026",
-    "medium": "Oil on canvas",
-    "dimensions": "51 x 55 in",
-    "image": "4_NamoKsitigarbhaNamoSyamatara.jpeg",
-    "alt": "",
-    "description": ""
-  },
-  {
-    "id": "NN005",
-    "title": "Mt Meru!",
-    "year": "2026",
-    "medium": "Oil on canvas",
-    "dimensions": "22 x 24 in",
-    "image": "5_MtMeru!.jpeg",
-    "alt": "",
-    "description": ""
-  },
-  {
-    "id": "NN006",
-    "title": "",
-    "year": "2026",
-    "medium": "Oil on canvas",
-    "dimensions": "12 x 16 in",
-    "image": "6_Tuttare.jpg",
-    "alt": "",
-    "description": ""
-  },
-  {
-    "id": "NN007",
-    "title": "",
-    "year": "2026",
-    "medium": "Oil on canvas",
-    "dimensions": "16 x 20 in",
-    "image": "7_Visitor.jpeg",
-    "alt": "",
-    "description": ""
-  },
-  {
-    "id": "NN008",
-    "title": "Adornments of the Birds",
-    "year": "2026",
-    "medium": "Oil on canvas",
-    "dimensions": "18 x 16 in",
-    "image": "8_AdornmentsOfTheBirds.jpeg",
-    "alt": "",
-    "description": ""
-  },
-  {
-    "id": "NN009",
-    "title": "A Duck, Again",
-    "year": "2005",
-    "medium": "Oil on silk",
-    "dimensions": "17 x 16 inches",
-    "image": "ADuckAgain.jpg",
-    "alt": "",
-    "description": ""
-  },
-  {
-    "id": "NN010",
-    "title": "Into the bardo we go",
-    "year": "2025",
-    "medium": "Oil on canvas",
-    "dimensions": "40 x 40 in",
-    "image": "IntoTheBardoWeGo.jpg",
-    "alt": "",
-    "description": ""
-  },
-  {
-    "id": "NN011",
-    "title": "Entering the Belly of a Horse and Coming Out the Womb of a Mule",
-    "year": "2025",
-    "medium": "Oil on silk on canvas",
-    "dimensions": "40 x 116 in",
-    "image": "EnteringTheBellyOfAHorseAndComingOutTheWombOfAMule.jpg",
-    "alt": "",
-    "description": ""
-  },
-  {
-    "id": "NN012",
-    "title": "Naga Comes to Say Hello",
-    "year": "2025",
-    "medium": "Oil on silk",
-    "dimensions": "40 x 40 in",
-    "image": "NagaComesToSayHello.jpg",
-    "alt": "",
-    "description": ""
-  }
+ {
+   "id": "NN006",
+   "title": "",
+   "year": "2026",
+   "medium": "Oil on canvas",
+   "dimensions": "12 x 16 in",
+   "image": "6_Tuttare.jpg",
+   "alt": "",
+   "description": ""
+ },
+ {
+   "id": "NN001",
+   "title": "Untitled",
+   "year": "2025",
+   "medium": "Oil on canvas",
+   "dimensions": "55 x 5 in",
+   "image": "1_Untitled.jpeg",
+   "alt": "",
+   "description": ""
+ },
+ {
+   "id": "NN002",
+   "title": "Kleshas",
+   "year": "2026",
+   "medium": "Oil on canvas",
+   "dimensions": "24 x 48 in",
+   "image": "2_Kleshas.jpeg",
+   "alt": "",
+   "description": ""
+ },
+ {
+   "id": "NN003",
+  "title": "Your Gods are in Rebirth",
+   "year": "2025",
+   "medium": "Oil on silk",
+   "dimensions": "25 x 26 in",
+   "image": "YourGodsareinRebirth.jpg",
+   "alt": "",
+   "description": ""
+ },
+ {
+   "id": "NN004",
+   "title": "Namo Kṣitigarbha, Namo Śyāmatārā",
+   "year": "2026",
+   "medium": "Oil on canvas",
+   "dimensions": "51 x 55 in",
+   "image": "4_NamoKsitigarbhaNamoSyamatara.jpeg",
+   "alt": "",
+   "description": ""
+ },
+ {
+   "id": "NN005",
+   "title": "Mt Meru!",
+   "year": "2026",
+   "medium": "Oil on canvas",
+   "dimensions": "22 x 24 in",
+   "image": "5_MtMeru!.jpeg",
+   "alt": "",
+   "description": ""
+ },
+ {
+   "id": "NN007",
+   "title": "",
+   "year": "2026",
+   "medium": "Oil on canvas",
+   "dimensions": "16 x 20 in",
+   "image": "7_Visitor.jpeg",
+   "alt": "",
+   "description": ""
+ },
+ {
+   "id": "NN009",
+   "title": "A Duck, Again",
+   "year": "2025",
+   "medium": "Oil on silk",
+   "dimensions": "17 x 16 inches",
+   "image": "ADuckAgain.jpg",
+   "alt": "",
+   "description": ""
+ },
+ {
+   "id": "NN010",
+   "title": "Into the bardo we go",
+   "year": "2025",
+   "medium": "Oil on canvas",
+   "dimensions": "40 x 40 in",
+   "image": "IntoTheBardoWeGo.jpg",
+   "alt": "",
+   "description": ""
+ }
 ]
