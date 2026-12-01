@@ -1,4 +1,14 @@
 [
+{
+   "id": "NN001",
+   "title": "Untitled",
+   "year": "2025",
+   "medium": "Oil on canvas",
+   "dimensions": "55 x 55 in",
+   "image": "1_Untitled.jpeg",
+   "alt": "",
+   "description": ""
+ },
  {
    "id": "NN006",
    "title": "",
@@ -6,16 +16,6 @@
    "medium": "Oil on canvas",
    "dimensions": "12 x 16 in",
    "image": "6_Tuttare.jpg",
-   "alt": "",
-   "description": ""
- },
- {
-   "id": "NN001",
-   "title": "Untitled",
-   "year": "2025",
-   "medium": "Oil on canvas",
-   "dimensions": "55 x 5 in",
-   "image": "1_Untitled.jpeg",
    "alt": "",
    "description": ""
  },
