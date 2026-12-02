@@ -64,7 +64,7 @@ function cvParagraphs(value){
 }
 function mantraRule(){
   const phrase="oṃ tāre tuttāre ture svāhā";
-  return '<div class="cv-mantra-rule" aria-hidden="true">'+Array(9).fill(phrase).join("")+'</div>';
+  return '<div class="cv-mantra-rule" aria-hidden="true">'+Array(9).fill(phrase).join(" ")+'</div>';
 }
 function cvMarkup(profile,exhibitions,selection,printMode=false){
   const solo=selectedCvExhibitions(exhibitions,selection,"solo");
