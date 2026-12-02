@@ -32,7 +32,7 @@
 .cv-portrait{width:104px;height:128px;object-fit:cover;object-position:center}
 .cv-kicker{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#999;margin:0 0 3px}
 .cv-profile h2{font-size:22px;font-weight:300;color:#555;margin:0 0 7px}
-.cv-contact{display:flex;gap:16px;flex-wrap:wrap;font-size:11px;color:#888}
+.cv-contact{display:flex;gap:16px;flex-wrap:wrap;font-size:11px;color:#888}.cv-contact-link{display:inline-flex;align-items:center;gap:5px;color:inherit}.cv-contact-link svg{width:14px;height:14px;display:block}.cv-contact-link:hover{text-decoration:none;color:#555}.cv-actions{display:flex;gap:8px;flex-wrap:wrap}.cv-actions .cv-print-button{margin-top:18px}
 .cv-document section{margin-top:22px}
 .cv-document h3{font-size:10px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:#999;margin:0 0 8px}
 .cv-document p{margin:0;color:#666}
