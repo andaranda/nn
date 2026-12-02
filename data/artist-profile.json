@@ -1,0 +1,11 @@
+{
+  "name": "Nancy Nguyen",
+  "portrait": "images/Portrait.jpg",
+  "bio": "Nancy Nguyen is an artist living in Berkeley, CA. Nguyen’s work examines paradoxes found in Buddhist texts and aims to dismantle nature into transphenomenal experiences. She uses the act of painting to explore the tension between awareness and the inconceivable, in mutual annihilation.",
+  "artistStatement": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum. Aenean lacinia bibendum nulla sed consectetur.",
+  "website": "https://oaht.to",
+  "instagram": "https://www.instagram.com/oaht.n/",
+  "education": [
+    "BFA, San Jose State University"
+  ]
+}
