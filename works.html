@@ -6,9 +6,63 @@
 <title>Artwork Archive — Nancy Nguyen</title>
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
 <link rel="stylesheet" href="assets/css/style.css">
-<script src="assets/js/site.js" defer></script>
+<style>
+html:not(.works-access) .archive-main{display:none}
+.works-gate{max-width:360px;margin:18vh auto 0;padding:24px var(--page-margin);color:var(--text)}
+.works-gate h1{font-size:18px;font-weight:400;margin:0 0 8px}
+.works-gate p{font-size:12px;color:var(--muted);margin:0 0 18px}
+.works-gate form{display:flex;gap:8px;align-items:center}
+.works-gate input{min-width:0;flex:1;border:1px solid var(--rule);border-radius:2px;padding:9px 10px;font:inherit;font-size:13px}
+.works-gate button{border:1px solid #e3e3e3;border-radius:2px;background:#fff;color:#666;padding:8px 12px;font:inherit;font-size:12px;cursor:pointer}
+.works-gate button:hover{border-color:#aaa;color:#444}
+.works-gate input:focus-visible,.works-gate button:focus-visible{outline:1px solid #999;outline-offset:2px}
+.works-gate-error{min-height:1.5em;margin-top:10px!important;color:#8a5555!important}
+html.works-access .works-gate{display:none}
+</style>
+<script>
+try{if(sessionStorage.getItem("nn-works-access")==="1")document.documentElement.classList.add("works-access");}catch(e){}
+</script>
 </head>
 <body class="artwork-archive">
 <header class="archive-header"><a class="site-name" href="/">Nancy Nguyen</a><span>Artwork Archive</span></header>
+<section class="works-gate" aria-labelledby="works-gate-title">
+<h1 id="works-gate-title">Artwork Archive</h1>
+<p>This archive is password-protected.</p>
+<form id="works-password-form">
+<input id="works-password" type="password" name="password" placeholder="Password" autocomplete="current-password" required aria-label="Password">
+<button type="submit">Enter</button>
+</form>
+<p id="works-password-error" class="works-gate-error" role="status" aria-live="polite"></p>
+</section>
 <main class="archive-main"><h1>Artwork Archive</h1><p class="archive-intro">Inventory and documentation of artworks. Use “Print tear sheet” on any entry to prepare a one-page curatorial PDF.</p><details class="cv-tool"><summary>Artist CV</summary><div class="cv-tool-content"><div id="cv-preview"><p class="empty-state">Artist profile loading…</p></div><div class="cv-actions"><button type="button" class="tear-sheet-button cv-print-button" id="print-cv">Print CV</button><button type="button" class="tear-sheet-button cv-print-button" id="print-cv-samples">CV + samples</button></div></div></details><div id="works-grid" class="archive-list"><p class="empty-state">Artwork records loading…</p></div></main>
+<script>
+(function(){
+  const form=document.getElementById("works-password-form");
+  if(!form)return;
+  const salt="b571306714b626e5d9cbd80c1c200d4f";
+  const expected="f0de40611434efd0f06a8e30e955b3d9f5e5697633a18a357fe4bd047eda3087";
+  const input=document.getElementById("works-password");
+  const message=document.getElementById("works-password-error");
+  form.addEventListener("submit",async function(event){
+    event.preventDefault();
+    message.textContent="";
+    if(!window.crypto||!crypto.subtle){
+      message.textContent="Password verification is unavailable in this browser.";
+      return;
+    }
+    const bytes=new TextEncoder().encode(salt+":"+input.value);
+    const hash=await crypto.subtle.digest("SHA-256",bytes);
+    const actual=Array.from(new Uint8Array(hash),b=>b.toString(16).padStart(2,"0")).join("");
+    if(actual===expected){
+      try{sessionStorage.setItem("nn-works-access","1");}catch(e){}
+      document.documentElement.classList.add("works-access");
+      input.value="";
+      window.dispatchEvent(new Event("works:unlocked"));
+    }else{
+      message.textContent="That password is not correct.";
+      input.select();
+    }
+  });
+})();
+</script>
 </body></html>
