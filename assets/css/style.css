@@ -9,3 +9,11 @@
 @media(prefers-reduced-motion:reduce){.mantra-transition{transition:none}}
 /* Artwork archive */
 .artwork-archive{height:auto;min-height:100%;padding-top:78px}.archive-header{position:fixed;z-index:20;top:0;left:0;right:0;min-height:64px;display:flex;align-items:center;justify-content:space-between;padding:12px var(--page-margin);background:rgb(255 255 255 / .94);border-bottom:1px solid var(--rule);font-size:12px;color:#888}.archive-main{max-width:1120px;margin:0 auto;padding:24px var(--page-margin) 64px}.archive-main h1{font-size:18px;font-weight:400;margin:0 0 4px;color:#555}.archive-intro{color:#888;font-size:12px;margin:0 0 24px}.archive-list{display:flex;flex-direction:column;gap:14px}.archive-entry{border:1px solid #e6e6e6;border-radius:3px;padding:14px;display:grid;grid-template-columns:minmax(140px,240px) minmax(0,1fr);gap:18px;align-items:start}.archive-images{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start}.archive-images img{display:block;max-width:100%;height:auto;max-height:300px;object-fit:contain}.archive-primary-image{width:auto;max-width:100%;max-height:300px}.archive-secondary-image{width:auto;max-height:160px}.archive-details h2{font-size:14px;font-weight:400;color:#555;margin:0 0 8px}.archive-field{font-size:12px;color:#777;margin:3px 0;overflow-wrap:anywhere}.archive-label{color:#555}.archive-filename{color:#aaa;font-size:11px;margin-top:8px}.archive-entry:empty{display:none}@media(max-width:600px){.artwork-archive{padding-top:60px}.archive-header{min-height:56px;padding:10px 12px}.archive-main{padding:18px 12px 48px}.archive-entry{grid-template-columns:1fr;gap:12px;padding:10px}.archive-images{max-height:none}.archive-images img{max-height:260px}.archive-details h2{font-size:13px}}
+
+/* Curatorial tear sheet controls */
+.archive-entry-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.archive-entry-heading h2{min-width:0}
+.tear-sheet-button{flex:none;border:1px solid #e3e3e3;border-radius:2px;background:#fff;color:#777;padding:5px 9px;font:inherit;font-size:11px;cursor:pointer;transition:border-color .15s,color .15s}
+.tear-sheet-button:hover{border-color:#aaa;color:#444}
+.tear-sheet-button:focus-visible{outline:1px solid #999;outline-offset:2px}
+@media(max-width:600px){.archive-entry-heading{gap:8px}.tear-sheet-button{font-size:10px;padding:5px 7px}}
