@@ -1,0 +1,107 @@
+[
+  {
+    "id": "S002",
+    "position": 1,
+    "include": true
+  },
+  {
+    "id": "S001",
+    "position": 2,
+    "include": true
+  },
+  {
+    "id": "S003",
+    "position": 3,
+    "include": true
+  },
+  {
+    "id": "G018",
+    "position": 4,
+    "include": true
+  },
+  {
+    "id": "G017",
+    "position": 5,
+    "include": true
+  },
+  {
+    "id": "G016",
+    "position": 6,
+    "include": true
+  },
+  {
+    "id": "G015",
+    "position": 7,
+    "include": true
+  },
+  {
+    "id": "G014",
+    "position": 8,
+    "include": true
+  },
+  {
+    "id": "G013",
+    "position": 9,
+    "include": true
+  },
+  {
+    "id": "G012",
+    "position": 10,
+    "include": true
+  },
+  {
+    "id": "G011",
+    "position": 11,
+    "include": true
+  },
+  {
+    "id": "G010",
+    "position": 12,
+    "include": true
+  },
+  {
+    "id": "G009",
+    "position": 13,
+    "include": true
+  },
+  {
+    "id": "G008",
+    "position": 14,
+    "include": true
+  },
+  {
+    "id": "G007",
+    "position": 15,
+    "include": true
+  },
+  {
+    "id": "G006",
+    "position": 16,
+    "include": true
+  },
+  {
+    "id": "G005",
+    "position": 17,
+    "include": true
+  },
+  {
+    "id": "G004",
+    "position": 18,
+    "include": true
+  },
+  {
+    "id": "G003",
+    "position": 19,
+    "include": true
+  },
+  {
+    "id": "G002",
+    "position": 20,
+    "include": true
+  },
+  {
+    "id": "G001",
+    "position": 21,
+    "include": true
+  }
+]
